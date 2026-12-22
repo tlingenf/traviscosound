@@ -1,0 +1,37 @@
+<div class="application-interaction">
+  <button
+    class="join-button join-button-primary application-toggle"
+    type="button"
+    aria-controls="musician-application-panel"
+    aria-expanded="false">
+    Join the Project
+    <span aria-hidden="true">↗</span>
+  </button>
+  <div
+    class="application-panel"
+    id="musician-application-panel"
+    role="region"
+    aria-label="Musician application"
+    hidden>
+    {% if site.musician_application_form_url %}
+    <p class="application-loading" role="status" aria-live="polite">Loading the application…</p>
+    <template id="musician-application-template">
+      <iframe
+        src="{{ site.musician_application_form_url | escape }}"
+        title="Musician application for Travis Co Sound"
+        loading="eager"
+        allowfullscreen></iframe>
+    </template>
+    {% elsif jekyll.environment == "development" %}
+    <p class="application-fallback">
+      The application form is not configured yet. Add the Microsoft Forms embed URL to
+      <code>musician_application_form_url</code> in <code>_config.yml</code>.
+    </p>
+    {% else %}
+    <p class="application-fallback">
+      The online application is not available yet. You can
+      <a href="{{ '/' | relative_url }}#contact">contact Travis using the form on the home page</a>.
+    </p>
+    {% endif %}
+  </div>
+</div>

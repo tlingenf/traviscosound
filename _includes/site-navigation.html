@@ -1,0 +1,15 @@
+<nav class="page-nav" aria-label="Site">
+  <a class="page-nav-brand" href="{{ '/' | relative_url }}">Travis Co Sound</a>
+  <div class="page-nav-links">
+    {% if page.url == '/' %}
+    <a href="{{ '/' | relative_url }}" aria-current="page">Home</a>
+    {% else %}
+    <a href="{{ '/' | relative_url }}">Home</a>
+    {% endif %}
+    {% if page.url contains '/join' %}
+    <a href="{{ '/join/' | relative_url }}" aria-current="page">Join the Band</a>
+    {% else %}
+    <a href="{{ '/join/' | relative_url }}">Join the Band</a>
+    {% endif %}
+  </div>
+</nav>

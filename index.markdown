@@ -1,18 +1,23 @@
 ---
 layout: default
+social_title: "Home | Travis Co Sound"
+section_nav:
+  - label: About
+    url: "#about"
+  - label: Music
+    url: "#music"
+  - label: Originals
+    url: "#samples"
+  - label: Performance
+    url: "#performances"
+  - label: Contact
+    url: "#contact"
 
 ---
 
 <header class="hero" id="top">
-	<nav class="site-nav" aria-label="Main navigation">
-		<div class="nav-links">
-			<a href="#about">About</a>
-			<a href="#music">Music</a>
-			<a href="#samples">Originals</a>
-			<a href="#performances">Performance</a>
-			<a href="#contact">Contact</a>
-		</div>
-	</nav>
+	{% include site-navigation.html %}
+	{% include section-navigation.html %}
 	<div class="hero-inner">
 		<div class="hero-copy">
 			<h1>Travis Co<br>Sound</h1>
