@@ -23,6 +23,9 @@ description: Austin, Texas based guitarist, vocalist, multi-instrumentalist, aud
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.traviscosound.com" # the base hostname & protocol for your site, e.g. http://example.com
 
+# Add the public Microsoft Forms embed URL here when the musician application is ready.
+musician_application_form_url: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAIGJGDJUOVNOTzhXWENWTzU3MldESFQ3QTJZSlcxUS4u&embed=true"
+
 github_username:  tlingenf
 
 # Build settings

@@ -116,6 +116,44 @@ h2 {
   text-transform: uppercase;
 }
 
+.page-nav {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0.75rem 5vw;
+  color: var(--white);
+  background: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.page-nav a {
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+}
+
+.page-nav a:hover,
+.page-nav a:focus-visible,
+.page-nav a[aria-current="page"] {
+  border-color: var(--yellow);
+}
+
+.page-nav-brand {
+  font-family: var(--display);
+  letter-spacing: 0.04em;
+}
+
+.page-nav-links {
+  display: flex;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
 .nav-mark,
 .nav-links a {
   text-decoration: none;
@@ -659,13 +697,23 @@ h2 {
     padding: 1rem 6vw;
   }
 
+  .page-nav {
+    padding-right: 6vw;
+    padding-left: 6vw;
+  }
+
+  .site-nav .nav-links {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.4rem 1rem;
+  }
+
   .nav-links {
     gap: 1rem;
   }
 
-  .nav-links a:nth-child(1),
-  .nav-links a:nth-child(2) {
-    display: none;
+  .page-nav-links {
+    gap: 1rem;
   }
 /* 
   .hero {
