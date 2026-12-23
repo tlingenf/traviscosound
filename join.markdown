@@ -10,13 +10,13 @@ extra_css: "/assets/css/join.css"
 extra_js: "/assets/js/musician-application.js"
 section_nav:
   - label: The Sound
-    url: "#sound"
+    url: "/join/#sound"
   - label: The Vision
-    url: "#vision"
+    url: "/join/#vision"
   - label: The Players
-    url: "#players"
+    url: "/join/#players"
   - label: Join
-    url: "#application"
+    url: "/join/#application"
 ---
 
 <header class="join-hero" id="top">
