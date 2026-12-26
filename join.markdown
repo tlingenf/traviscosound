@@ -25,8 +25,8 @@ section_nav:
   <div class="join-hero-inner">
     <div class="join-hero-copy">
       <p class="eyebrow">Original Rock Project <span aria-hidden="true">•</span> Austin, Texas</p>
-      <h1>I've Written the Songs. Now Let's Bring Them to Life.</h1>
-      <p class="join-hero-lede">I'm Travis, an Austin guitarist and songwriter looking to bring my original rock songs to life with a band.</p>
+      <h3>Gritty Blues Rock • Heavy Alternative • Psychedelic Progressive Rock</h3>
+      <p class="join-hero-lede">I'm Travis, an Austin guitarist and songwriter. I've been writing songs over the last several years and now it is time to bring them to life. The music is guitar-driven rock that fuses bluesy grit, alternative edge, progressive atmosphere, mixed with a bit of metal. Songs weave through thunderous riffs to haunting, melodic passages, to catchy sing-along hooks.</p>
       <div class="join-hero-body">
         <p>I'm looking for creative musicians who connect with the music and want to bring their own ideas to the songs.</p>
       </div>
