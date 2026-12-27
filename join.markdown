@@ -63,11 +63,11 @@ section_nav:
       <p class="section-intro">These are rough, self-produced samples of a few songs I've written.</p>
     </div>
 	<div class="track-grid">
-		<article class="track">
-			<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" title="SoundCloud audio player" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2391579183&amp;color=%23b85622&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;buying=false&amp;sharing=false&amp;download=false&amp;show_artwork=true&amp;show_playcount=false"></iframe>
-		</article>
     <article class="track">
 			<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" title="SoundCloud audio player" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2391579180&amp;color=%23b85622&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;buying=false&amp;sharing=false&amp;download=false&amp;show_artwork=true&amp;show_playcount=false"></iframe>
+		</article>
+		<article class="track">
+			<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" title="SoundCloud audio player" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2391579183&amp;color=%23b85622&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;buying=false&amp;sharing=false&amp;download=false&amp;show_artwork=true&amp;show_playcount=false"></iframe>
 		</article>
 		<article class="track">
 			<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" title="SoundCloud audio player" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2391578313&amp;color=%23b85622&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;buying=false&amp;sharing=false&amp;download=false&amp;show_artwork=true&amp;show_playcount=false"></iframe>
