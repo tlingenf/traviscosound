@@ -8,13 +8,21 @@
   let opened = false;
 
   function openApplication() {
+    const template = document.getElementById("musician-application-template");
+    const form = template && template.content.querySelector("iframe");
+
+    if (form && window.matchMedia("(max-width: 720px)").matches) {
+      const url = new URL(form.src);
+      url.searchParams.delete("embed");
+      window.location.assign(url.href);
+      return;
+    }
+
     panel.hidden = false;
     buttons.forEach((button) => button.setAttribute("aria-expanded", "true"));
 
     if (!opened) {
       opened = true;
-      const template = document.getElementById("musician-application-template");
-
       if (template) {
         const embed = template.content.cloneNode(true);
         const iframe = embed.querySelector("iframe");
