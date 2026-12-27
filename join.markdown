@@ -25,7 +25,7 @@ section_nav:
   <div class="join-hero-inner">
     <div class="join-hero-copy">
       <p class="eyebrow">Original Rock Project <span aria-hidden="true">•</span> Austin, Texas</p>
-      <h3>Gritty Blues Rock • Heavy Alternative • Psychedelic Progressive Rock</h3>
+      <h3>Gritty Blues Rock • Heavy Alternative • Psychedelic Progressive Rock • Cinematic Textures</h3>
       <p class="join-hero-lede">I'm Travis, an Austin guitarist and songwriter. I've been writing songs over the last several years and now it is time to bring them to life. The music is guitar-driven rock that fuses bluesy grit, alternative edge, progressive atmosphere, mixed with a bit of metal. Songs weave through thunderous riffs to haunting, melodic passages, to catchy sing-along hooks.</p>
       <div class="join-hero-body">
         <p>I'm looking for creative musicians who connect with the music and want to bring their own ideas to the songs.</p>
@@ -58,8 +58,8 @@ section_nav:
 
   <section class="join-section join-recordings" id="recordings" aria-labelledby="recordings-heading">
     <div class="join-section-heading">
-      <p class="eyebrow">Original recordings</p>
-      <h2 id="recordings-heading">Hear the Music</h2>
+      <p class="eyebrow">Hear the Music</p>
+      <h2 id="recordings-heading">Music Samples</h2>
       <p class="section-intro">These are rough, self-produced samples of a few songs I've written.</p>
     </div>
 	<div class="track-grid">
